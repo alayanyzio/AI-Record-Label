@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Daydream Records</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Georgia", serif;
+      background-color: #0f0f10; /* off-black */
+      color: #f5f1e8; /* cream */
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(180deg, #f4c2c2, #0f0f10);
+    }
+
+    header h1 {
+      font-size: 48px;
+      letter-spacing: 3px;
+      color: #f5f1e8;
+    }
+
+    header p {
+      font-style: italic;
+      color: #f4c2c2; /* baby pink */
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .song {
+      background-color: #1a1a1d;
+      border: 1px solid #b76e79; /* muted red */
+      border-radius: 12px;
+      overflow: hidden;
+      transition: 0.3s;
+    }
+
+    .song:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 20px rgba(244, 194, 194, 0.2);
+    }
+
+    .song img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .song-content {
+      padding: 15px;
+    }
+
+    .song h2 {
+      font-size: 18px;
+      margin: 5px 0;
+      color: #f4c2c2; /* baby pink */
+    }
+
+    .song p {
+      font-size: 13px;
+      color: #d8cfc4; /* soft cream */
+      line-height: 1.4;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 10px;
+      filter: sepia(20%);
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      font-size: 12px;
+      color: #b76e79;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>DAYDREAM RECORDS</h1>
+  <p>romanticizing the static ✶ a digital heartbreak archive</p>
+</header>
+
+<div class="container">
+
+  <!-- SONG 1 -->
+  <div class="song">
+    <img src="Velvet_Static.jpeg">
+    <div class="song-content">
+      <h2>Velvet Static</h2>
+      <p>falling in love with something unreal. dreamy, distorted romance.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="Velvet Static.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- SONG 2 -->
+  <div class="song">
+    <img src="Everyone's_Watching.jpeg">
+    <div class="song-content">
+      <h2>Everyone's Watching</h2>
+      <p>feeling constantly perceived / judged. pressure of being “seen”.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="Everyone's Watching.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- SONG 3 -->
+  <div class="song">
+    <img src="Cherry_Colored_lies.jpeg">
+    <div class="song-content">
+      <h2>Cherry Colored Lie</h2>
+      <p>romanticizing something toxic. soft, hypnotic, deceptive love.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="Cherry Colored Lie.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- SONG 4 -->
+   <div class="song">
+    <img src="softviolence.jpeg">
+    <div class="song-content">
+      <h2>softviolence</h2>
+      <p>quiet emotional damage in relationships. gentle but destructive love.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="softviolence.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- SONG 5 -->
+   <div class="song">
+    <img src="Digital_Doll.jpeg">
+    <div class="song-content">
+      <h2>Digital Doll</h2>
+      <p>creating a perfect version of yourself online. identity vs reality.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="Digital Doll.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+<!-- SONG 6 -->
+   <div class="song">
+    <img src="offline..jpeg">
+    <div class="song-content">
+      <h2>offline.</h2>
+      <p>wanting to disappear / disconnect. burnout from constant noise.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="offline..mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- SONG 7 -->
+   <div class="song">
+    <img src="Star_Complex.jpeg">
+    <div class="song-content">
+      <h2>Star Complex</h2>
+      <p>craving attention but hating it at the same time. fame vs emptiness</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="Star Complex.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- SONG 8 -->
+   <div class="song">
+    <img src="Neon_Lights.jpeg">
+    <div class="song-content">
+      <h2>Neon Lights</h2>
+      <p>grieving who you used to be. cinematic, nighttime, glowing sadness.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="Neon Lights.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- SONG 9 -->
+   <div class="song">
+    <img src="mirror.jpeg">
+    <div class="song-content">
+      <h2>Mirror</h2>
+      <p>performing different versions of yourself. identity fragmentation.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="Mirror.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+  <!-- SONG 10 -->
+   <div class="song">
+    <img src="Heaven_Feels_Synthetic.jpeg">
+    <div class="song-content">
+      <h2>Heaven Feels Synthetic</h2>
+      <p>realizing happiness doesn’t feel real. artificial perfection / emotional numbness.</p>
+      <p><strong>Made with:</strong> Suno / Perchance / ChatGPT.</p>
+      <audio controls>
+        <source src="Heaven Feels Synthetic.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © Daydream Records — a coquette grief archive
+</footer>
+
+</body>
+</html>
